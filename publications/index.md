@@ -17,6 +17,20 @@ Baker Lab members displayed in bold in the author lines.
 
 ---
 
+<a id="10.1021/acsami.6c23179">&nbsp;</a>
+<div class="pub">
+<div class='altmetric-embed' data-badge-type='donut' data-doi="10.1021/acsami.6c23179"></div>
+<div class="__dimensions_badge_embed__" data-doi="10.1021/acsami.6c23179" data-hide-zero-citations="true" data-legend="hover-bottom" data-style="small_circle"></div>
+    <span class="pub-title"><a href="https://doi.org/10.1021/acsami.6c23179" target="_new">Methacrylate Surface Chemistry as a Modulator of Salivary Pellicle Composition and Early Oral Biofilm Formation: A Proof-of-Concept Study</a></span>
+    <span class="pub-authors">Tsuzuki-Gorham, F.M., Wong, J.R., Krieger, M.C., Logan, M.G., Lewis, S.H., <span class="pub-member-author" title='An official member of the lab at the time of publication'>Baker, J.L.</span>, de Lucena, F.S., Pfeifer, C.S.</span>
+    <div class="pub-info">
+    <div class="pub-highlights">
+    <span style="display: inline-block; padding-bottom: 5px;">- Compared BisEMA and PEGDMA surfaces to determine how methacrylate chemistry affects salivary pellicle composition and early biofilm formation.</span><br><span style="display: inline-block; padding-bottom: 5px;">- PEGDMA retained more protein and a pellicle composition closer to whole saliva, while BisEMA showed greater enrichment of albumin and hornerin.</span><br><span style="display: inline-block; padding-bottom: 5px;">- Taxon-level microcosm differences associated with substrate and pellicle presence included enrichment of <i>S. mutans</i> and <i>Veillonella</i> on BisEMA.</span>
+    </div>
+    </div>
+    <span class="pub-journal"> 📚 <b>ACS Applied Materials & Interfaces</b>, 2026 | 🔍 <a href="http://scholar.google.com/scholar?hl=en&q=Methacrylate+Surface+Chemistry+Salivary+Pellicle" target="_blank">Google Scholar</a> | 🔗 <a href="https://doi.org/10.1021/acsami.6c23179" target="_blank">doi:10.1021/acsami.6c23179</a></span>
+</div>
+
 <a id="10.1128/mbio.00647-26">&nbsp;</a>
 <div class="pub">
 <div class='altmetric-embed' data-badge-type='donut' data-doi="10.1128/mbio.00647-26"></div>
